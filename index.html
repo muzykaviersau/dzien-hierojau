@@ -44,7 +44,7 @@
     />
     <style>
       html {
-        background-color: #1a1a1a;
+        background-color: transparent;
       }
       @font-face {
         font-family: "CormorantLocal";
@@ -59,17 +59,18 @@
         font-weight: 600;
         font-style: normal;
       }
-      body {
-        min-height: 100vh;
+body {
+  min-height: 100vh;
+  margin: 0;
 
-        background:
-          linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55)),
-          url("images/dzien-hierojau-bg.webp");
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.55)),
+    url("images/dzien-hierojau-bg.webp");
 
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-      }
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
       h2 {
         color: #d8b36a;
         font-size: 32px;
@@ -775,6 +776,15 @@
       .project-note .project-credit a:hover {
         text-decoration: underline;
       }
+      @media (min-width: 901px) {
+  body {
+    min-height: calc(100vh + 20px);
+  }
+
+  .layout {
+    padding-top: 10px;
+  }
+}
     </style>
   </head>
   <body>
